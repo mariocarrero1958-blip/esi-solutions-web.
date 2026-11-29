@@ -1,0 +1,1 @@
+(function(){function apply(){const en=document.documentElement.lang==='en';document.querySelectorAll('#nosotros [data-es][data-en]').forEach(el=>{el.textContent=en?el.dataset.en:el.dataset.es})}new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});apply()})();

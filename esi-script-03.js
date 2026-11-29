@@ -1,0 +1,1 @@
+(function(){function sync(){let en=document.documentElement.lang==='en';document.querySelectorAll('.new-image-gallery figcaption').forEach(e=>e.textContent=en?e.dataset.en:e.dataset.es)}new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});sync()})();

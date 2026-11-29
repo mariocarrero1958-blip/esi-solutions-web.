@@ -1,0 +1,1 @@
+(function(){function sync(){const en=document.documentElement.lang==='en';document.querySelectorAll('#software-digital [data-es][data-en]').forEach(el=>el.textContent=en?el.dataset.en:el.dataset.es)}new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});sync();})();

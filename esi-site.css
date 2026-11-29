@@ -1,0 +1,740 @@
+
+:root{--blue:#006cce;--navy:#08254a;--light:#edf6ff;--ink:#142b46}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.5 Arial,sans-serif;color:var(--ink);background:#f7faff}header{position:sticky;top:0;background:white;z-index:20;box-shadow:0 2px 12px #09294a1c}.wrap{max-width:1180px;margin:auto;padding:0 20px}.bar{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:82px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy);font-weight:900;line-height:1.13}.seal{border:3px solid var(--blue);border-radius:50%;width:62px;height:62px;display:grid;place-items:center;font-size:25px;color:var(--blue)}nav{display:flex;gap:22px;align-items:center}nav a{color:var(--navy);text-decoration:none;font-weight:600;font-size:14px}nav a:hover{color:var(--blue)}button,.btn{cursor:pointer;background:var(--blue);color:#fff;border:0;border-radius:9px;padding:12px 19px;font-weight:700;text-decoration:none;display:inline-block;font-size:14px}.outline{background:#fff;color:var(--blue);border:1.5px solid var(--blue)}.menu{display:none}.hero{background:linear-gradient(90deg,rgba(4,24,48,.84) 0%,rgba(4,30,59,.58) 32%,rgba(4,30,59,.12) 57%,rgba(4,30,59,0) 75%),url("portada_vehiculos.jpg") center right / cover no-repeat;color:#fff;padding:78px 0 82px;overflow:hidden}.hero h1{font-size:clamp(32px,5vw,58px);line-height:1.09;max-width:720px;margin:0 0 20px}.hero p{font-size:19px;max-width:670px}.hero .btn{background:#1688ff;color:#fff}.hero .btn.outline{background:#fff;color:#06477f;border:2px solid #fff}.hero .btn.outline:hover{background:#eaf4ff;color:#063765}.hero-art{display:none;font-size:clamp(45px,7vw,92px);letter-spacing:18px;opacity:.8;text-align:right;margin-top:-20px}.eyebrow{font-weight:700;letter-spacing:2px;color:#bde4ff;text-transform:uppercase;font-size:12px}section{padding:64px 0}h2{font-size:clamp(26px,3.5vw,38px);color:var(--navy);margin:0 0 10px}.intro{color:#53667c;margin:0 0 28px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}.card{background:white;border:1px solid #dce9f5;border-radius:16px;overflow:hidden;box-shadow:0 6px 20px #082d5210}.card .content{padding:25px}.visual{height:230px;display:flex;align-items:center;justify-content:center;font-size:100px;background:linear-gradient(140deg,#e7f6ff,#8ac2f2)}.visual.dash{background:linear-gradient(140deg,#eaf3fa,#9fc6e6)}.card h3{font-size:25px;color:#07366a;margin:0 0 8px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.tag{padding:7px 10px;border-radius:8px;background:#eaf4ff;font-size:13px;color:#084e92}.actions{display:flex;gap:10px;flex-wrap:wrap}.service{background:#eaf3fc}.servicegrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.tile{background:white;padding:24px 17px;border-radius:12px;border:1px solid #d6e6f5}.tile span{font-size:31px}.tile h3{font-size:17px;color:var(--navy)}.details{display:none;background:#fff;border-top:1px solid #e0eaf4;padding:22px 25px}.details.open{display:block}.details ul{padding-left:20px}.note{font-size:13px;color:#637489}.contact{background:var(--navy);color:#fff}.contact h2{color:#fff}.contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:35px}label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px}input,select,textarea{width:100%;padding:12px;border:1px solid #b8d1e6;border-radius:7px;font:inherit}textarea{min-height:110px}form{background:white;color:var(--navy);border-radius:14px;padding:24px}footer{background:#061b35;color:#d3e6f7;padding:25px 0;font-size:13px}.pill{display:inline-block;padding:7px 11px;background:#d6efff;color:#004c90;border-radius:50px;font-weight:700;font-size:12px;margin-bottom:12px}.footnote{font-size:12px;color:#c0d5e8}.notice{background:#fff5d8;border-left:4px solid #d19b19;padding:14px 18px;margin-top:22px;color:#54400a;font-size:13px}
+@media(max-width:850px){.menu{display:block}nav{display:none;position:absolute;top:82px;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:20px;box-shadow:0 10px 18px #0002}nav.show{display:flex}.bar>.btn{display:none}.grid,.contactgrid{grid-template-columns:1fr}.servicegrid{grid-template-columns:repeat(2,1fr)}.hero{padding:60px 0;background-position:63% center;background-image:linear-gradient(180deg,rgba(4,24,48,.76) 0%,rgba(4,30,59,.55) 38%,rgba(4,30,59,.06) 100%),url("portada_vehiculos.jpg")}.hero-art{margin:15px 0 0;text-align:left}.visual{height:200px}}@media(max-width:470px){.servicegrid{grid-template-columns:1fr}.brand{font-size:13px}.seal{width:50px;height:50px;font-size:19px}.bar{min-height:72px}nav{top:72px}.hero-art{letter-spacing:5px;font-size:44px}}
+ .lang{border:1px solid #bad3eb;background:#fff;color:#07366a;padding:4px 5px;border-radius:6px;font-size:12px;font-weight:600;width:69px;min-width:69px}.regions{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}.region{border:1px solid #b4d5f5;border-radius:12px;padding:18px;background:#ffffff13}.region h3{margin:0 0 7px}.region p{margin:0;font-size:13px}.subhead{margin:25px 0 12px;color:#08254a}.config{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.config span{background:#d7ecff;border-radius:8px;padding:8px 14px;font-weight:700}.servicegrid{grid-template-columns:repeat(3,1fr)}@media(max-width:850px){.regions{grid-template-columns:1fr}.servicegrid{grid-template-columns:repeat(2,1fr)}}@media(max-width:470px){.servicegrid{grid-template-columns:1fr}.lang{padding:3px 4px;width:65px;min-width:65px}} 
+.brandcopy{display:flex;flex-direction:column;gap:3px;white-space:nowrap}
+.brandcopy strong{font-size:17px;letter-spacing:.4px}
+.brandcopy small{font-size:10px;font-weight:500;letter-spacing:.1px}
+@media(max-width:1100px){.bar{gap:10px}.brandcopy strong{font-size:15px}.brandcopy small{font-size:9px}nav{gap:11px}}
+@media(max-width:650px){.brandcopy strong{font-size:13px}.brandcopy small{font-size:8px;white-space:normal;max-width:155px}.bar{gap:6px}.seal{flex-shrink:0}}
+.brand-logo{width:66px;height:66px;object-fit:contain;flex-shrink:0;border-radius:50%}@media(max-width:470px){.brand-logo{width:48px;height:48px}}
+
+/* Compact desktop selector and dedicated touch-friendly mobile language controls */
+#language{width:82px;max-width:82px;min-width:82px;padding:6px 4px;font-size:12px;flex-shrink:0}
+#language-label{font-size:12px;flex-shrink:0}
+.mobile-language{display:none}
+@media(max-width:850px){
+  .bar>#language,.bar>#language-label{display:none!important}
+  .mobile-language{display:block;padding:6px 0 16px;border-bottom:1px solid #dbe8f4;margin-bottom:8px;color:#08254a;font-weight:700}
+  .mobile-language-buttons{display:flex;gap:10px;margin-top:9px}
+  .mobile-language-buttons button{flex:1;padding:11px 7px;font-size:14px;background:#f0f6fc;color:#08254a;border:1px solid #b6cfe5;border-radius:8px}
+  .mobile-language-buttons button[aria-pressed="true"]{background:#006cce;color:#fff;border-color:#006cce}
+}
+
+/* V16: Dashcam occupies the full available row; no empty right-hand column. */
+@media(min-width:851px){
+  #dashcam-section .dashcam-card{grid-column:1 / -1;display:grid;grid-template-columns:minmax(260px,38%) minmax(0,1fr);align-items:stretch}
+  #dashcam-section .dashcam-card>.visual{height:auto;min-height:270px}
+  #dashcam-section .dashcam-card>.content{display:flex;flex-direction:column;justify-content:center}
+  #dashcam-section .dashcam-card>.details{grid-column:1 / -1}
+}
+@media(max-width:850px){#dashcam-section .dashcam-card{grid-column:auto}}
+
+/* V17: Cabecera de productos con la misma composición horizontal que Dashcam. */
+#productos .products-heading{display:grid;grid-template-columns:minmax(260px,38%) minmax(0,1fr);gap:0;align-items:stretch;padding:0;overflow:hidden;background:#fff;border:1px solid #dce9f5;border-radius:16px;box-shadow:0 6px 20px #082d5210;margin:8px 0 28px}
+#productos .products-heading-photo{background:linear-gradient(140deg,#eaf3fa,#9fc6e6);min-height:250px;display:flex;align-items:center;justify-content:center;padding:14px}
+#productos .products-heading-photo img{display:block;width:100%;height:100%;max-height:290px;object-fit:contain}
+#productos .products-heading-copy{padding:28px;display:flex;flex-direction:column;justify-content:center;gap:16px;min-width:0}
+#productos .products-heading h2{margin:0;max-width:none}
+#productos .products-heading .intro{margin:0;padding:0;border:0;font-size:16px;line-height:1.6}
+@media(max-width:850px){#productos .products-heading{grid-template-columns:1fr}#productos .products-heading-photo{min-height:185px}#productos .products-heading-photo img{max-height:230px}#productos .products-heading-copy{padding:22px}}
+
+/* ESI Solutions — sixteen individual specialties */
+.esi-specialties-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:30px 0}.esi-specialty-card{background:#fff;border:1px solid #dce7f2;border-radius:18px;overflow:hidden;box-shadow:0 6px 22px rgba(13,53,110,.09);transition:transform .2s,box-shadow .2s}.esi-specialty-card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(13,53,110,.15)}.esi-specialty-card img{display:block;width:100%;height:215px;object-fit:cover;background:#e9f1f9}.esi-specialty-content{padding:20px}.esi-specialty-number{display:inline-block;color:#165fbd;background:#e8f2ff;border-radius:20px;font-size:12px;font-weight:800;padding:4px 10px;margin-bottom:10px}.esi-specialty-content h3{font-size:1.13rem;margin:0 0 10px;color:#123e72;line-height:1.3}.esi-specialty-content p{font-size:.95rem;line-height:1.65;margin:0;color:#465b70}@media(max-width:960px){.esi-specialties-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.esi-specialties-grid{grid-template-columns:1fr;gap:17px}.esi-specialty-card img{height:230px}}
+
+/* V28: unified soft-blue depth for Our Journey */
+#trayectoria.history{background:linear-gradient(135deg,#e8f3ff 0%,#f2f7fd 52%,#dcecfb 100%);border:1px solid #cbdff2;border-radius:24px;padding:34px 28px;margin-top:40px;box-shadow:0 12px 34px rgba(15,63,121,.09)}
+#trayectoria .history-item{background:linear-gradient(155deg,#fafdff 0%,#e5f1ff 100%);border:1px solid #c7dcf1;border-top:4px solid #176bc0;box-shadow:0 9px 24px rgba(15,63,121,.12);transition:transform .2s,box-shadow .2s}
+#trayectoria .history-item:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(15,63,121,.16)}
+#trayectoria .history-date{color:#07549f}
+#trayectoria .history-note{background:rgba(255,255,255,.52);border-radius:12px;padding:13px 16px}
+@media(max-width:600px){#trayectoria.history{padding:25px 16px;border-radius:18px}}
+
+
+.platform-card{grid-column:1/-1}.platform-card .card-body{padding:24px}.platform-main{display:block;width:100%;max-height:330px;object-fit:contain;background:#f7faff;border-radius:14px;margin:16px auto}.platform-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}.platform-gallery figure{margin:0;background:#f4f8fd;border:1px solid #dce8f8;border-radius:12px;overflow:hidden}.platform-gallery img{display:block;width:100%;height:160px;object-fit:contain}.platform-gallery figcaption{padding:8px;text-align:center;color:#153969;font-size:.9rem;font-weight:650}.platform-cta{display:inline-block;padding:12px 18px;background:#086ed0;color:white!important;border-radius:10px;text-decoration:none;font-weight:700}@media(max-width:650px){.platform-gallery{grid-template-columns:1fr}.platform-gallery img{height:210px}.platform-card .card-body{padding:16px}}
+
+.photo-product{padding:10px;background:#f1f6fb}.photo-product img{width:100%;height:100%;object-fit:contain}.technical-section{background:#fff}.technical-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.technical-grid figure{margin:0;border:1px solid #d9e7f5;border-radius:13px;overflow:hidden;background:#f6f9fc}.technical-grid img{width:100%;height:180px;object-fit:contain;display:block}.technical-grid figcaption{padding:11px 13px;font-size:14px;font-weight:700;color:#08254a}.gps-section{background:#eaf3fc}.gps-layout{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.gps-layout img{width:100%;border-radius:14px;max-height:340px;object-fit:contain;background:white}@media(max-width:750px){.technical-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gps-layout{grid-template-columns:1fr}.technical-grid img{height:145px}}@media(max-width:470px){.technical-grid{grid-template-columns:1fr}.technical-grid img{height:190px}.hero{background-position:59% center}}
+
+
+.products-heading{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:34px;align-items:center;margin:8px 0 28px;padding:20px 26px;background:linear-gradient(105deg,#edf6ff,#fff);border:1px solid #dce9f5;border-radius:15px}
+.products-heading h2{margin:0;max-width:690px;font-size:clamp(27px,3vw,37px);line-height:1.18}
+.products-heading .intro{margin:0;padding-left:23px;border-left:3px solid #0875dc;font-size:16px;line-height:1.6}
+@media(max-width:750px){.products-heading{grid-template-columns:1fr;gap:12px;padding:18px}.products-heading .intro{padding-left:14px}}
+
+
+
+/* Full vehicle visibility, without cover cropping */
+.hero{position:relative;background-color:#092e54!important;background-image:linear-gradient(90deg,rgba(4,27,53,.97) 0%,rgba(4,30,59,.90) 32%,rgba(4,30,59,.18) 64%,transparent 100%),url("portada_vehiculos.jpg")!important;background-repeat:no-repeat!important;background-position:center,right center!important;background-size:100% 100%,auto 100%!important;min-height:470px;display:flex;align-items:center;padding:54px 0!important}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero h1{max-width:510px;font-size:clamp(32px,4vw,51px)}
+.hero p{max-width:460px}
+@media(max-width:850px){
+.hero{display:block;min-height:0;background-image:linear-gradient(180deg,#082e55,#104f85)!important;background-size:cover!important;padding:42px 0 0!important}
+.hero .wrap{padding-bottom:30px}
+.hero::after{content:"";display:block;width:100%;aspect-ratio:1200/563;background:url("portada_vehiculos.jpg") center center/contain no-repeat;background-color:#d5e7f3}
+.hero h1{max-width:100%;font-size:clamp(30px,7vw,44px)}
+.hero p{max-width:100%}
+}
+
+
+
+/* Match the approved full-width Dashcam layout without changing its functionality. */
+@media(min-width:851px){
+ #productos .mdvr-card{grid-column:1 / -1;display:grid;grid-template-columns:minmax(260px,38%) minmax(0,1fr);align-items:stretch}
+ #productos .mdvr-card>.visual{height:auto;min-height:270px}
+ #productos .mdvr-card>.content{display:flex;flex-direction:column;justify-content:center}
+ #productos .mdvr-card>.details{grid-column:1 / -1}
+}
+@media(max-width:850px){#productos .mdvr-card{grid-column:auto}}
+
+
+
+/* V19: New user-supplied images, no changes to approved card layout */
+#productos .photo-product img{width:100%;height:100%;min-height:270px;object-fit:contain;object-position:center;background:#f6f9fc;display:block}
+#productos .new-image-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+#productos .new-image-gallery figure{margin:0;border:1px solid #dce5ef;border-radius:14px;overflow:hidden;background:#f7fafc}
+#productos .new-image-gallery img{display:block;width:100%;height:230px;object-fit:contain}
+#productos .new-image-gallery figcaption{padding:10px 14px;font-size:14px;color:#1c3857;font-weight:600}
+@media(max-width:650px){#productos .new-image-gallery{grid-template-columns:1fr}#productos .new-image-gallery img{height:210px}}
+
+
+.region .region-city{font-size:1.05rem;font-weight:700;color:#1455a0;margin:9px 0 5px}.region .region-city+p{font-size:.9rem;opacity:.85}
+
+#nosotros{background:linear-gradient(180deg,#eaf1f8 0%,#dfeaf7 52%,#eaf1f8 100%)}#nosotros .history{margin-top:36px;padding-top:30px;border-top:1px solid #d8e5f5}.history-intro{max-width:760px}.history-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin:25px 0 17px}.history-item{background:linear-gradient(155deg,#f8fbff,#e4eef9);border:1px solid #d8e4f4;border-top:4px solid #1759a8;border-radius:13px;padding:20px 17px;box-shadow:0 7px 22px rgba(20,65,115,.07)}.history-date{display:block;color:#1559aa;font-weight:800;font-size:1.1rem;margin-bottom:12px}.history-date small{font-size:.63rem;letter-spacing:.06em}.history-item h3{font-size:1.07rem;margin:0 0 10px}.history-item p{font-size:.93rem;line-height:1.65;margin:0}.history-note{font-size:.86rem;color:#526277;border-left:3px solid #9bb9df;padding:9px 12px;background:#f3f7fc;border-radius:4px}@media(max-width:920px){.history-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:570px){.history-grid{grid-template-columns:1fr}.history-item{padding:18px}}
+
+.purpose{margin-top:48px}.purpose>h2{margin:12px 0 22px}.purpose-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.purpose-item{background:#fff;border:1px solid #dce6f3;border-top:4px solid #1854a2;border-radius:14px;padding:24px;box-shadow:0 6px 20px rgba(16,57,112,.06)}.purpose-item h3{color:#174d96;margin:0 0 12px}.purpose-item p{line-height:1.7;margin:0}@media(max-width:800px){.purpose-grid{grid-template-columns:1fr}.purpose-item{padding:20px}}
+
+
+/* ESI Solutions v24 — organized service portfolio */
+.esi-portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}.esi-portfolio-card{background:#fff;border:1px solid #dbe6f4;border-radius:18px;padding:23px;box-shadow:0 8px 25px rgba(18,56,110,.06)}.esi-portfolio-icon{font-size:30px;display:block;margin-bottom:13px}.esi-portfolio-card h3{color:#12478e;margin:0 0 10px;font-size:1.1rem}.esi-portfolio-card p{margin:0;line-height:1.65;color:#4c5c70}.esi-process{margin-top:23px;padding:23px 25px;border-radius:16px;background:#eaf3ff;border:1px solid #cfdef3}.esi-process h3{color:#12478e;margin:0 0 10px}.esi-process p{margin:0;line-height:1.8}.esi-portfolio-note{margin-top:18px;font-size:.89rem;opacity:.78;line-height:1.6}@media(max-width:850px){.esi-portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:580px){.esi-portfolio-grid{grid-template-columns:1fr}.esi-portfolio-card{padding:20px}}
+
+
+/* V27: soft blue-gray backgrounds and layered cards; original content retained */
+body{background:linear-gradient(145deg,#edf4fc 0%,#f4f8fe 48%,#e6f0fb 100%);}
+header{background:rgba(242,248,255,.97);backdrop-filter:blur(10px)}
+section:not(.hero):not(.contact){background:linear-gradient(145deg,#edf4fc 0%,#e5effa 55%,#f1f7ff 100%)}
+section.service,section.gps-section{background:linear-gradient(125deg,#dceafa,#edf5ff 60%,#dbe9f8)!important}
+.card,.tile,.esi-specialty-card,.products-heading,#productos .products-heading{background:linear-gradient(155deg,#fafdff 0%,#eaf3ff 100%)!important;border-color:#c9dcee!important;box-shadow:0 9px 24px rgba(10,55,106,.11)!important}
+.esi-specialty-card:hover,.card:hover,.tile:hover{box-shadow:0 15px 30px rgba(10,55,106,.17)!important}
+.esi-specialty-content{background:linear-gradient(145deg,#f7fbff,#e7f2ff)}
+.technical-grid figure,.platform-gallery figure{background:linear-gradient(150deg,#f5faff,#e4f0fd)}
+.details,form{background:linear-gradient(145deg,#fcfeff,#edf5ff)}
+input,select,textarea{background:#f8fbff}
+.contact{background:linear-gradient(135deg,#08254a,#103d70)!important}
+@media(prefers-reduced-motion:reduce){.esi-specialty-card{transition:none}}
+
+
+
+/* V29: consistent visual treatment for Our Identity */
+#nosotros .purpose{margin-top:36px;padding:32px 28px 34px;border:1px solid #cbdff3;border-radius:22px;background:linear-gradient(140deg,#dceafb 0%,#eaf3fd 50%,#d5e6f8 100%);box-shadow:0 13px 34px rgba(21,70,132,.10)}
+#nosotros .purpose-grid{gap:18px}
+#nosotros .purpose-item{background:linear-gradient(155deg,#f8fbff 0%,#e1eefc 100%);border:1px solid #c5d9f0;border-top:4px solid #176bc0;border-radius:16px;box-shadow:0 9px 25px rgba(15,63,121,.12);transition:transform .2s,box-shadow .2s}
+#nosotros .purpose-item:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(15,63,121,.17)}
+#productos .products-heading-photo{background:linear-gradient(140deg,#dceafb,#f0f6ff)}
+#productos .products-heading-photo img{object-fit:contain;background:linear-gradient(140deg,#dceafb,#f0f6ff)}
+@media(max-width:650px){#nosotros .purpose{padding:22px 15px}}
+
+
+
+html, body { background: #EAF1F8 !important; background-image: none !important; }
+
+
+
+/* V32 — Paleta general uniforme. Conserva las tarjetas y paneles interiores. */
+:root{--esi-background:#EAF1F8;--esi-surface:#F3F8FE;--esi-border:#CADCEC;}
+html,body{background:var(--esi-background)!important;background-image:none!important;}
+section:not(.hero):not(.contact),section.service,section.gps-section,#nosotros,#productos,#servicios,#rastreo,#galeria-tecnica{background:var(--esi-background)!important;background-image:none!important;}
+/* Mantener diferenciación visual en elementos internos, no en el fondo de cada sección */
+#trayectoria.history{background:linear-gradient(135deg,#e8f3ff 0%,#f2f7fd 52%,#dcecfb 100%)!important;}
+#nosotros .purpose{background:linear-gradient(140deg,#dceafb 0%,#eaf3fd 50%,#d5e6f8 100%)!important;}
+header{background:rgba(242,248,255,.97)!important;}
+/* Hero y contacto siguen en azul oscuro para legibilidad */
+
+
+
+/* Responsive refinements: maintain the approved blue-gray palette. */
+html{scroll-padding-top:95px}body{overflow-x:hidden}img{max-width:100%}
+:focus-visible{outline:3px solid #1688ff;outline-offset:3px}
+@media(max-width:960px){.wrap{padding-left:18px;padding-right:18px}.esi-specialties-grid{gap:17px}.esi-specialty-card img{height:205px}.esi-specialty-content{padding:18px}}
+@media(max-width:650px){
+ section{padding-top:42px;padding-bottom:42px}.wrap{padding-left:16px;padding-right:16px}
+ .hero{padding-top:52px;padding-bottom:56px}.hero h1{font-size:clamp(29px,8vw,40px)}.hero p{font-size:16px;line-height:1.6}
+ .esi-specialties-grid{gap:16px;margin:22px 0}.esi-specialty-card img{height:auto;aspect-ratio:16/10;object-fit:cover}
+ .esi-specialty-content{padding:17px 18px 20px}.esi-specialty-content h3{font-size:1.08rem}.esi-specialty-content p{font-size:.94rem;line-height:1.6}
+ .card .content{padding:19px}.platform-card .card-body{padding:18px}
+ .platform-main{max-height:270px}.platform-gallery{gap:12px}.platform-gallery img{height:180px}
+ .contactgrid{gap:22px}form{padding:19px}.regions{gap:12px}
+ h2{line-height:1.2}.actions{gap:9px}.actions .btn{max-width:100%;white-space:normal;text-align:center}
+}
+@media(max-width:390px){.wrap{padding-left:13px;padding-right:13px}.brandcopy small{max-width:125px}.brand-logo{width:43px;height:43px}.esi-specialty-card img{aspect-ratio:4/3}.servicegrid{gap:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.esi-specialty-card{transition:none}}
+
+
+
+/* Keep the entire MDVR photo visible and separate the title from the photo on mobile. */
+@media (max-width:850px){
+ #productos .mdvr-card{display:flex!important;flex-direction:column!important;min-width:0!important;overflow:hidden!important}
+ #productos .mdvr-card>.visual.photo-product{width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;padding:14px 14px 0!important;box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;background:transparent!important}
+ #productos .mdvr-card>.visual.photo-product img{display:block!important;width:100%!important;height:auto!important;max-height:300px!important;min-height:0!important;object-fit:contain!important;object-position:center!important;border-radius:12px!important;background:transparent!important}
+ #productos .mdvr-card>.content{width:100%!important;box-sizing:border-box!important;padding-top:20px!important;position:relative!important}
+ #productos .mdvr-card>.content h3{position:static!important;margin-top:0!important;line-height:1.2!important}
+ #productos .mdvr-card>.details{width:100%!important;box-sizing:border-box!important}
+}
+@media(max-width:420px){#productos .mdvr-card>.visual.photo-product img{max-height:245px!important}}
+
+
+
+html{scroll-padding-top:90px}
+#feedback{white-space:pre-wrap;overflow-wrap:anywhere}
+#quoteform input:focus-visible,#quoteform select:focus-visible,#quoteform textarea:focus-visible,
+button:focus-visible,a:focus-visible{outline:3px solid #3279d8;outline-offset:3px}
+@media(max-width:720px){#nav a{min-height:44px;display:flex;align-items:center}}
+
+
+
+#productos .alarm-app-card{grid-column:1/-1;display:grid;grid-template-columns:minmax(250px,38%) minmax(0,1fr);align-items:stretch}
+#productos .alarm-app-card>.visual{min-height:270px;display:flex;align-items:center;justify-content:center;padding:18px;background:#f3f7fc}
+#productos .alarm-app-card>.visual img{display:block;width:100%;max-height:330px;object-fit:contain;border-radius:12px}
+#productos .alarm-app-card>.content{display:flex;flex-direction:column;justify-content:center}
+#productos .alarm-app-card>.details{grid-column:1/-1}
+#productos .alarm-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}
+#productos .alarm-gallery figure{margin:0;background:#edf4fb;padding:12px;border-radius:14px;text-align:center}
+#productos .alarm-gallery img{width:100%;height:210px;object-fit:contain}
+#productos .alarm-gallery figcaption{font-size:.9rem;margin-top:8px;color:#24517b}
+@media(max-width:850px){#productos .alarm-app-card{display:flex;flex-direction:column}#productos .alarm-app-card>.visual{min-height:0;padding:14px}#productos .alarm-app-card>.visual img{max-height:280px}#productos .alarm-gallery{grid-template-columns:1fr}#productos .alarm-gallery img{height:auto;max-height:230px}}
+
+
+
+/* The full alarm kit must be visible on phones, without cropping or overlap. */
+@media (max-width:850px){
+ #productos .alarm-app-card{display:flex!important;flex-direction:column!important;overflow:hidden!important}
+ #productos .alarm-app-card>.visual.photo-product{display:block!important;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:auto!important;overflow:visible!important;padding:14px!important;box-sizing:border-box!important;background:#f3f7fc!important}
+ #productos .alarm-app-card>.visual.photo-product img{display:block!important;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;object-position:center!important;margin:0 auto!important}
+ #productos .alarm-app-card>.content{position:relative!important;width:100%!important;height:auto!important;padding-top:20px!important;box-sizing:border-box!important}
+ #productos .alarm-app-card>.details{width:100%!}
+}
+
+
+
+/* Mobile product cards: intrinsic image ratio, no fixed-height frame or overlap. */
+@media(max-width:850px){
+ #dashcam-section .dashcam-card,#productos .alarm-app-card{display:flex!important;flex-direction:column!important;align-items:stretch!important;overflow:hidden!important;height:auto!important}
+ #dashcam-section .dashcam-card>.visual.photo-product,#productos .alarm-app-card>.visual.photo-product{display:block!important;position:relative!important;flex:none!important;float:none!important;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:auto!important;overflow:visible!important;padding:16px 16px 8px!important;margin:0!important;background:#f3f7fc!important;box-sizing:border-box!important}
+ #dashcam-section .dashcam-card>.visual.photo-product img,#productos .alarm-app-card>.visual.photo-product img{display:block!important;position:static!important;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;object-position:center!important;margin:0 auto!important;border-radius:10px!important}
+ #dashcam-section .dashcam-card>.content,#productos .alarm-app-card>.content{display:block!important;position:relative!important;flex:none!important;float:none!important;width:100%!important;height:auto!important;min-height:0!important;clear:both!important;margin:0!important;padding:22px 19px 20px!important;box-sizing:border-box!important;transform:none!important}
+ #dashcam-section .dashcam-card>.content h3,#productos .alarm-app-card>.content h3{position:static!important;display:block!important;clear:both!important;margin:0 0 16px!important;transform:none!important;line-height:1.22!important}
+ #dashcam-section .dashcam-card>.details,#productos .alarm-app-card>.details{flex:none!important;width:100%!important;clear:both!important}
+}
+
+
+
+/* Dedicated fixed-ratio media boxes; images never participate in text layout. */
+#dashcam-section .dashcam-card .esi-v41-photo,#productos .alarm-app-card .esi-v41-photo{display:block!important;position:relative!important;flex:0 0 auto!important;align-self:stretch!important;width:100%!important;max-width:100%!important;min-height:0!important;height:auto!important;overflow:hidden!important;margin:0!important;padding:0!important;background:#f3f7fc!important;box-sizing:border-box!important}
+#dashcam-section .dashcam-card .esi-v41-photo{aspect-ratio:1/1!important}
+#productos .alarm-app-card .esi-v41-photo{aspect-ratio:1318/1193!important}
+#dashcam-section .dashcam-card .esi-v41-photo>img,#productos .alarm-app-card .esi-v41-photo>img{display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;max-width:none!important;object-fit:contain!important;object-position:center!important;margin:0!important;padding:8px!important;box-sizing:border-box!important;transform:none!important}
+#dashcam-section .dashcam-card>.content,#productos .alarm-app-card>.content{position:relative!important;z-index:1!important;clear:both!important;margin:0!important;transform:none!important;background:transparent!important}
+@media(max-width:850px){#dashcam-section .dashcam-card,#productos .alarm-app-card{display:flex!important;flex-direction:column!important}#dashcam-section .dashcam-card>.content,#productos .alarm-app-card>.content{padding:18px 19px 22px!important}}
+
+
+
+/* Imagen de gestión de flotas: sin bandas blancas laterales */
+#rastreo .gps-layout>img{display:block!important;width:100%!important;height:auto!important;max-height:none!important;object-fit:fill!important;background:transparent!important;border-radius:14px!important;align-self:center!important}
+#rastreo .gps-layout{align-items:center}
+#plataformas .esi-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:24px 0 18px}
+#plataformas .esi-video-item{min-width:0;margin:0;padding:12px;border:1px solid #d5e5f5;border-radius:15px;background:#edf5fc}
+#plataformas .esi-video-item video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#091d34;border-radius:10px}
+#plataformas .esi-video-item figcaption{padding:10px 2px 2px;font-size:15px;font-weight:700;color:#153969}
+@media(max-width:700px){#plataformas .esi-video-grid{grid-template-columns:1fr;gap:14px}#plataformas .esi-video-item{padding:9px}#rastreo .gps-layout>img{width:100%!important;height:auto!important;max-height:none!important}}
+
+
+
+/* The new portrait image displays in full, without a white frame or side padding. */
+#plataformas .platform-gallery figure:last-child{padding:0!important;margin:0!important;overflow:hidden!important;background:transparent!important;border:0!important;box-shadow:none!important;align-self:start!important}
+#plataformas .platform-gallery figure:last-child img{display:block!important;width:100%!important;height:auto!important;max-height:none!important;min-height:0!important;object-fit:contain!important;object-position:center!important;aspect-ratio:auto!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important}
+#plataformas .platform-gallery figure:last-child figcaption{margin:0!important;padding:10px 8px!important}
+@media(max-width:700px){#plataformas .platform-gallery figure:last-child{width:100%!important}#plataformas .platform-gallery figure:last-child img{width:100%!important;height:auto!important;max-height:none!important}}
+
+
+
+#plataformas .platform-gallery{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important;align-items:stretch!important}
+#plataformas .platform-gallery figure,#plataformas .platform-gallery figure:last-child{display:flex!important;flex-direction:column!important;min-width:0!important;overflow:hidden!important;margin:0!important;padding:0!important;border:1px solid #d4e3f3!important;border-radius:13px!important;background:#e9f2fb!important;box-shadow:none!important}
+#plataformas .platform-gallery figure img,#plataformas .platform-gallery figure:last-child img{display:block!important;width:100%!important;height:auto!important;aspect-ratio:16/9!important;object-fit:contain!important;object-position:center!important;max-height:none!important;min-height:0!important;background:#101b2b!important;border:0!important;border-radius:0!important;padding:0!important;margin:0!important}
+#plataformas .platform-gallery figure figcaption,#plataformas .platform-gallery figure:last-child figcaption{margin:0!important;padding:12px 8px!important;flex:1!important;text-align:center!important;background:#e9f2fb!important;color:#153969!important;font-size:.9rem!important;font-weight:700!important}
+@media(max-width:760px){#plataformas .platform-gallery{grid-template-columns:1fr!important;gap:16px!important}#plataformas .platform-gallery figure img,#plataformas .platform-gallery figure:last-child img{aspect-ratio:16/9!important;height:auto!important}}
+
+
+#plataformas .platform-gallery figure img{object-fit:contain!important;aspect-ratio:16/9!important;background:#e9f2fb!important}#plataformas .platform-gallery figure:nth-child(2) img{object-fit:contain!important}@media(max-width:760px){#plataformas .platform-gallery figure img{height:auto!important;aspect-ratio:16/9!important}}
+
+#galeria-tecnica .esi-models{margin-top:28px}#galeria-tecnica .esi-models h3{color:#103a72;font-size:clamp(1.25rem,2vw,1.65rem);margin:0 0 10px}#galeria-tecnica .esi-model-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:18px}#galeria-tecnica .esi-model{background:#fff;border:1px solid #d6e4f3;border-radius:15px;padding:20px;box-shadow:0 5px 17px rgba(9,45,89,.06)}#galeria-tecnica .esi-model h4{margin:0 0 10px;color:#0a438b;font-size:1.15rem}#galeria-tecnica .esi-model p{margin:0;line-height:1.6}#galeria-tecnica .esi-models .esi-model-note{margin-top:16px;font-size:.92rem;color:#536a82}@media(max-width:720px){#galeria-tecnica .esi-model-grid{grid-template-columns:1fr}#galeria-tecnica .esi-model{padding:16px}}
+
+.esi-catalog-v51{margin:30px auto;max-width:1100px}.esi-catalog-v51>h3{font-size:clamp(23px,3vw,32px);margin:0 0 10px}.esi-catalog-disclaimer{color:#64748b;margin-bottom:22px}.esi-catalog-card{background:#fff;border:1px solid #dce4ee;border-radius:18px;box-shadow:0 8px 26px rgba(18,46,86,.08);padding:22px;margin:0 0 22px}.esi-catalog-head{display:grid;grid-template-columns:minmax(220px,34%) minmax(0,1fr);gap:24px;align-items:start}.esi-catalog-visual{background:#f0f4f9;border-radius:14px;min-height:190px;display:flex;align-items:center;justify-content:center;overflow:hidden}.esi-catalog-photo{display:block;width:100%;height:auto;max-height:320px;object-fit:contain}.esi-photo-pending{color:#667b91;text-align:center;padding:45px 20px;font-size:14px}.esi-catalog-tag{display:inline-block;background:#e8f0fc;color:#1a4d91;border-radius:99px;padding:5px 12px;font-size:12px;font-weight:700}.esi-catalog-intro h3{font-size:25px;margin:10px 0}.esi-catalog-intro p{color:#56697d}.esi-catalog-intro details{margin-top:18px}.esi-catalog-intro summary{cursor:pointer;background:#1657a5;color:#fff;padding:13px 17px;border-radius:9px;font-weight:650}.esi-spec-content{padding-top:14px}.esi-spec-group{margin:15px 0 24px}.esi-spec-group h5{font-size:17px;margin:0 0 8px;color:#164b86;border-bottom:2px solid #d7e5f6;padding-bottom:8px}.esi-spec-group dl{margin:0}.esi-spec-group dl>div{display:grid;grid-template-columns:minmax(130px,34%) minmax(0,1fr);gap:12px;padding:10px 4px;border-bottom:1px solid #e6ebf2}.esi-spec-group dt{font-weight:650;color:#34465d}.esi-spec-group dd{margin:0;color:#34465d;overflow-wrap:anywhere;white-space:normal;line-height:1.55}@media(max-width:720px){.esi-catalog-card{padding:14px}.esi-catalog-head{grid-template-columns:1fr;gap:12px}.esi-catalog-visual{min-height:140px}.esi-spec-group dl>div{grid-template-columns:1fr;gap:3px}.esi-catalog-intro h3{font-size:22px}}
+
+
+/* Catálogo: misma gama azul grisácea del resto del sitio, sin fondos blancos aislados. */
+#galeria-tecnica .esi-catalog-v51{background:linear-gradient(145deg,#edf5fc 0%,#e3eff9 100%);border:1px solid #d1e2f1;border-radius:20px;padding:clamp(16px,3vw,32px)}
+#galeria-tecnica .esi-catalog-card{background:linear-gradient(145deg,#f5f9fe 0%,#eaf3fb 100%);border:1px solid #cbdfee;box-shadow:0 7px 22px rgba(14,58,102,.08)}
+#galeria-tecnica .esi-catalog-visual{background:linear-gradient(140deg,#eaf3fa,#c9dfef);border:1px solid #d4e5f2}
+#galeria-tecnica .esi-catalog-tag{background:#dceafa;color:#124779}
+#galeria-tecnica .esi-spec-content{background:transparent}
+#galeria-tecnica .esi-spec-group dl>div{border-bottom-color:#d5e4f0}
+@media(max-width:720px){#galeria-tecnica .esi-catalog-v51{padding:12px;border-radius:14px}#galeria-tecnica .esi-catalog-card{border-radius:12px}}
+
+
+.esi-catalog-visual{display:flex;align-items:center;justify-content:center;min-width:0}.esi-catalog-photo{width:100%;height:auto;max-height:320px;object-fit:contain;border-radius:12px;background:#f1f6fb}.esi-photo-note{font-size:.82rem;color:#47627b;background:#e8f2fa;border-radius:8px;padding:8px 10px}@media(max-width:760px){.esi-catalog-photo{max-height:260px}}
+
+
+.esi-catalog-v54{max-width:1100px;margin:42px auto 12px}
+.esi-catalog-v54>h3{font-size:clamp(23px,3vw,32px);margin:0 0 10px;color:#124779}
+.esi-catalog-v54 .esi-catalog-card{background:linear-gradient(135deg,#edf5fc,#e3eff9);border-color:#c9dfef}
+.esi-catalog-v54 .esi-catalog-visual{background:#fff}
+.esi-catalog-v54 .esi-catalog-photo{max-height:360px;object-fit:contain}
+.esi-catalog-v54 .esi-spec-content{max-height:none;overflow:visible}
+.esi-catalog-v54 .esi-spec-group dd{overflow-wrap:anywhere}
+@media(max-width:760px){.esi-catalog-v54 .esi-catalog-head{grid-template-columns:1fr}.esi-catalog-v54 .esi-catalog-photo{max-height:300px}}
+
+
+.esi-alarmas-soluciones{margin:28px 0 36px;max-width:1100px}.esi-alarmas-soluciones .alarm-app-card{width:100%;max-width:100%;margin:0}.esi-alarmas-soluciones img{max-width:100%;height:auto}@media(max-width:760px){.esi-alarmas-soluciones{margin:20px 0 28px}}
+
+
+.esi-fleet-v56{background:linear-gradient(145deg,#edf5fc 0%,#e3eff9 65%,#edf5fc 100%);padding:55px 0;color:#163b5d}
+.esi-fleet-v56 .esi-fleet-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:center;gap:28px}
+.esi-fleet-v56 h2{color:#124779;margin:14px 0}.esi-fleet-v56 .esi-fleet-copy p{line-height:1.7}
+.esi-fleet-v56 figure{margin:0;background:white;border:1px solid #c9dfef;border-radius:15px;overflow:hidden;box-shadow:0 8px 24px #0e426016}
+.esi-fleet-v56 figure img{display:block;width:100%;height:100%;object-fit:contain;background:#f8fbfe}
+.esi-fleet-v56 .esi-fleet-hero-figure img{height:310px}
+.esi-fleet-v56 figcaption{padding:12px 14px;color:#124779;font-size:13px;font-weight:700}
+.esi-fleet-v56 .esi-fleet-features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.esi-fleet-v56 .esi-fleet-features article{background:#ffffffc9;border:1px solid #c9dfef;border-radius:14px;padding:22px}
+.esi-fleet-v56 .esi-fleet-features h3{font-size:18px;color:#124779;margin:0 0 8px}.esi-fleet-v56 .esi-fleet-features p{font-size:15px;line-height:1.65;margin:0}
+.esi-fleet-v56 .esi-fleet-subheading{color:#124779;margin:35px 0 16px;font-size:23px}
+.esi-fleet-v56 .esi-fleet-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.esi-fleet-v56 .esi-fleet-gallery img{height:210px}
+.esi-fleet-v56 .esi-fleet-note{margin:22px 0 0;font-size:13px;line-height:1.65;color:#52697d}
+@media(max-width:800px){.esi-fleet-v56 .esi-fleet-hero{grid-template-columns:1fr}.esi-fleet-v56 .esi-fleet-gallery{grid-template-columns:1fr}.esi-fleet-v56 .esi-fleet-gallery img{height:auto;max-height:340px}.esi-fleet-v56 .esi-fleet-hero-figure img{height:auto;max-height:340px}}
+@media(max-width:560px){.esi-fleet-v56{padding:36px 0}.esi-fleet-v56 .esi-fleet-features{grid-template-columns:1fr}.esi-fleet-v56 .esi-fleet-features article{padding:17px}}
+
+
+
+.esi-fleet-functions{margin:24px 0;padding:24px;border:1px solid #c9dfef;border-radius:18px;background:linear-gradient(135deg,#edf5fc,#e3eff9);color:#173b59}
+.esi-fleet-functions h3{margin:0 0 12px;color:#124779;font-size:clamp(20px,2.5vw,27px)}
+.esi-fleet-functions p{margin:8px 0 16px;line-height:1.65}
+.esi-fleet-functions ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 18px;padding:0;list-style:none}
+.esi-fleet-functions li{padding:15px 16px 15px 38px;border:1px solid #c9dfef;border-radius:12px;background:rgba(255,255,255,.85);position:relative;line-height:1.45}
+.esi-fleet-functions li:before{content:'✓';position:absolute;left:15px;top:15px;color:#12649b;font-weight:800}
+.esi-fleet-functions .esi-fleet-functions-note{font-size:.91rem;border-top:1px solid #c9dfef;padding-top:14px;margin-bottom:0}
+@media(max-width:680px){.esi-fleet-functions{padding:16px}.esi-fleet-functions ul{grid-template-columns:1fr}}
+
+
+
+.esi-fleet-extra-alarms{margin:16px 0;padding:16px 18px;border-radius:14px;background:linear-gradient(135deg,#edf5fc,#e3eff9);border:1px solid #c9dfef}
+.esi-fleet-extra-alarms h4{margin:0 0 8px;color:#124779;font-size:1.06rem}
+.esi-fleet-extra-alarms p{margin:0;line-height:1.65}
+
+
+
+/* V60: consistent light blue-gray section background */
+html,body{background:#edf3f9!important}
+#productos,#galeria-tecnica,#rastreo,#dashcam-section,#servicios,#nosotros,#contacto{background:#edf3f9!important;background-image:none!important}
+#dashcam-section{padding:56px 0 60px}
+#dashcam-section .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+#dashcam-section h2{margin:0 0 24px;color:#123f73;font-size:clamp(1.65rem,3vw,2.2rem)}
+#dashcam-section .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+#dashcam-section .dashcam-card{width:100%;max-width:100%;box-sizing:border-box}
+#dashcam-section .dashcam-card>.details{width:100%}
+@media(max-width:680px){#dashcam-section{padding:38px 0}#dashcam-section .wrap{padding:0 16px}}
+
+
+
+/* Plataformas y monitoreo: integrar tarjeta y elementos con fondo azul grisáceo */
+#productos #plataformas.card,#plataformas.platform-card{background:#edf3f9!important;background-image:none!important;border:1px solid #cbdfee!important;box-shadow:none!important}
+#plataformas .card-body{background:#edf3f9!important;background-image:none!important}
+#plataformas .platform-main{background:#e7f0f9!important}
+#plataformas .platform-gallery figure,#plataformas .platform-gallery figure:last-child,#plataformas .platform-gallery figcaption,#plataformas .platform-gallery figure figcaption{background:#e7f0f9!important}
+#plataformas .esi-video-item{background:#e7f0f9!important}
+
+
+
+/* Fondo azul grisáceo continuo, sin tarjetas blancas en gestión de flotas */
+#rastreo.esi-fleet-v56 .esi-fleet-features article,
+#rastreo.esi-fleet-v56 .esi-fleet-functions li,
+#rastreo.esi-fleet-v56 .esi-fleet-functions,
+#rastreo.esi-fleet-v56 .esi-fleet-extra-alarms,
+#rastreo.esi-fleet-v56 figure,
+#rastreo.esi-fleet-v56 figcaption {
+ background:#e7f0f9!important;
+ background-image:none!important;
+ border-color:#c7dceb!important;
+}
+#rastreo.esi-fleet-v56 .esi-fleet-features article,
+#rastreo.esi-fleet-v56 .esi-fleet-functions li{box-shadow:none!important}
+#rastreo.esi-fleet-v56 .esi-fleet-hero-figure img,
+#rastreo.esi-fleet-v56 .esi-fleet-gallery img{background:#e7f0f9!important}
+
+
+
+/* International contacts: royal-blue visual continuity and responsive cards */
+#contacto.contact{background:linear-gradient(145deg,#0646a1 0%,#0759bc 52%,#073c8c 100%)!important;background-image:linear-gradient(145deg,#0646a1 0%,#0759bc 52%,#073c8c 100%)!important;color:#fff!important}
+#contacto .wrap>h2,#contacto .wrap>p,#contacto .contactgrid h2,#contacto .contactgrid p,#contacto .contactgrid .eyebrow{color:#fff!important}
+#contacto .regions{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch;margin:24px 0 34px}
+#contacto .region{min-width:0;overflow-wrap:anywhere;box-sizing:border-box;background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.34)!important;border-radius:16px;padding:20px;color:#fff!important;box-shadow:0 10px 26px rgba(0,20,60,.12)}
+#contacto .region h3,#contacto .region p,#contacto .region-city{color:#fff!important}
+#contacto .contactgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+#contacto form{background:#edf4fd!important;color:#173657!important;border-radius:18px;padding:24px;min-width:0;box-sizing:border-box}
+#contacto form label,#contacto form p{color:#173657!important}
+#contacto input,#contacto select,#contacto textarea{box-sizing:border-box;max-width:100%;width:100%}
+@media(max-width:850px){#contacto .regions{grid-template-columns:1fr!important;gap:12px}#contacto .contactgrid{grid-template-columns:1fr!important;gap:18px}#contacto .region{padding:18px}#contacto form{padding:18px}}
+
+
+
+/* Two clearly separate visual areas: royal-blue copy, original photo without dark overlay or cropping. */
+@media(min-width:851px){
+.hero#inicio{background:#0759bc!important;background-image:none!important;position:relative;isolation:isolate;min-height:470px;display:flex;align-items:center;padding:54px 0!important;overflow:hidden}
+.hero#inicio::before{content:"";position:absolute;right:0;top:0;bottom:0;width:49%;background:#d5e7f3 url("portada_vehiculos.jpg") center center/contain no-repeat;z-index:-1}
+.hero#inicio .wrap{width:100%;position:relative;z-index:1}
+.hero#inicio .wrap>*{max-width:46%}
+.hero#inicio h1{font-size:clamp(32px,3.6vw,49px);line-height:1.12}
+.hero#inicio p{font-size:17px}
+}
+@media(max-width:850px){
+.hero#inicio{background:#0759bc!important;background-image:none!important;padding:42px 0 0!important;min-height:0}
+.hero#inicio::before{display:none!important}
+.hero#inicio::after{content:"";display:block;width:100%;aspect-ratio:1200/563;background:#d5e7f3 url("portada_vehiculos.jpg") center center/contain no-repeat}
+.hero#inicio .wrap{padding-bottom:30px}
+}
+
+
+
+/* Royal-blue frame surrounding the hero photograph and international contacts. */
+@media(min-width:851px){
+.hero#inicio{background:#0759bc!important}
+.hero#inicio::before{top:22px!important;bottom:22px!important;right:22px!important;width:calc(49% - 22px)!important;border-radius:18px!important;background-color:#d5e7f3!important;background-size:contain!important;box-shadow:0 10px 28px rgba(0,27,75,.2)!important}
+}
+@media(max-width:850px){
+.hero#inicio::after{width:calc(100% - 32px)!important;margin:0 16px 18px!important;aspect-ratio:1200/563!important;border-radius:16px!important;box-shadow:0 8px 24px rgba(0,27,75,.17)!important;box-sizing:border-box!important}
+}
+#contacto.contact{background:#0759bc!important;background-image:none!important}
+#contacto .regions .region{background:#d5e7f3!important;border:1px solid #b8d6ef!important;color:#173657!important;box-shadow:0 10px 26px rgba(0,27,75,.16)!important}
+#contacto .regions .region h3,#contacto .regions .region p,#contacto .regions .region .region-city{color:#173657!important}
+#contacto form{background:#d5e7f3!important;border:1px solid #b8d6ef!important;box-shadow:0 10px 26px rgba(0,27,75,.16)!important}
+
+
+
+/* Recuadros con degradado azul suave y acabado consistente con la portada. */
+#contacto .regions .region,
+#contacto form{
+  background:linear-gradient(140deg,#f0f8ff 0%,#dcecfb 46%,#bad8f3 100%)!important;
+  border:1px solid rgba(255,255,255,.72)!important;
+  border-radius:18px!important;
+  box-shadow:0 12px 30px rgba(0,29,81,.20),inset 0 1px 0 rgba(255,255,255,.75)!important;
+  color:#173657!important;
+}
+#contacto .regions .region h3,
+#contacto .regions .region p,
+#contacto .regions .region .region-city{color:#173657!important}
+#contacto form label{color:#173657!important}
+@media(max-width:850px){#contacto .regions .region,#contacto form{border-radius:16px!important}}
+
+
+.esi-v69-tracking{padding:16px 19px;margin:0 0 18px;border:1px solid rgba(35,90,160,.24);border-radius:15px;background:linear-gradient(125deg,#dceafa,#b8d3ef);color:#143b69}.esi-v69-tracking h3{margin:0 0 9px;font-size:1.15rem;color:#123e7b}.esi-v69-tracking p{margin:0;line-height:1.65;color:#173e67}
+
+#productos .esi-tracking-product{display:flex;flex-direction:column;justify-content:center;min-height:210px;padding:16px;background:linear-gradient(140deg,#e8f2fc,#d4e6f8);border:1px solid #c3d9ef;border-radius:16px}#productos .esi-tracking-product .esi-v69-tracking{margin:0;width:100%;box-sizing:border-box;background:linear-gradient(125deg,#dceafa,#b8d3ef)}#productos .esi-tracking-product h3{line-height:1.3}#rastreo .esi-fleet-copy{min-width:0}#rastreo .esi-fleet-copy h2{line-height:1.2;overflow-wrap:anywhere}#rastreo .esi-fleet-hero{align-items:center}@media(max-width:800px){#productos .esi-tracking-product{min-height:auto}#rastreo .esi-fleet-copy h2{font-size:clamp(1.6rem,6vw,2.2rem)}} 
+
+
+.products-heading-copy .esi-v71-tracking-under-title{margin:16px 0 12px;width:100%;max-width:100%}
+.products-heading-copy .esi-v71-tracking-under-title .esi-tracking-product{display:block;width:100%;box-sizing:border-box}
+.products-heading-copy .esi-v71-tracking-under-title .esi-v69-tracking{width:100%;box-sizing:border-box}
+.products-heading-copy .esi-v71-tracking-under-title h3{margin-top:0}
+@media(max-width:720px){.products-heading-copy .esi-v71-tracking-under-title{margin:12px 0}}
+
+
+#accesorios-mdvr{padding:54px 0;background:linear-gradient(145deg,#e8f2fa,#dcebf7);color:#153b5d}#accesorios-mdvr .esi-accessory-heading{margin-bottom:24px}#accesorios-mdvr .esi-accessory-heading>span{font-size:13px;font-weight:800;letter-spacing:.09em;color:#0d5799}#accesorios-mdvr h2{color:#124779;margin:8px 0 12px}#accesorios-mdvr .esi-accessory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}#accesorios-mdvr .esi-accessory-card{min-width:0;overflow:hidden;border:1px solid #b7d1e7;border-radius:16px;background:linear-gradient(140deg,#edf6ff,#cfe4f7);box-shadow:0 5px 16px #103f6317}#accesorios-mdvr .esi-accessory-card>img{width:100%;height:210px;object-fit:contain;display:block;background:#f8fbff}#accesorios-mdvr .esi-accessory-body{padding:18px}#accesorios-mdvr h3{color:#123f70;font-size:19px;margin:0 0 9px}#accesorios-mdvr p{line-height:1.6}#accesorios-mdvr details{margin-top:12px;border-top:1px solid #a8c9e4;padding-top:10px}#accesorios-mdvr summary{cursor:pointer;font-weight:700;color:#075493}#accesorios-mdvr .esi-accessory-disclaimer{font-size:13px;margin-top:22px;color:#405e78}@media(max-width:900px){#accesorios-mdvr .esi-accessory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:580px){#accesorios-mdvr{padding:36px 0}#accesorios-mdvr .esi-accessory-grid{grid-template-columns:1fr}#accesorios-mdvr .esi-accessory-card>img{height:225px}}
+
+.esi-contact-hours-v76{font-weight:650;color:#164a88;margin-top:10px!important}.esi-contact-localtime-v76{font-size:.94rem;opacity:.85;margin:8px 0 18px}
+
+
+#dashcam-section .dash-v78-intro{max-width:860px;color:#4b6179;margin:8px 0 24px;line-height:1.65}
+#dashcam-section .dash-v78-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+#dashcam-section .dash-v78-card{border:1px solid #dbe6f1;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 9px 28px rgba(13,49,85,.09);display:flex;flex-direction:column}
+#dashcam-section .dash-v78-photo{background:linear-gradient(145deg,#f4f8fc,#e8f1fa);aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;padding:10px}
+#dashcam-section .dash-v78-photo img{width:100%;height:100%;object-fit:contain;border-radius:10px}
+#dashcam-section .dash-v78-content{padding:19px;display:flex;flex-direction:column;gap:10px;flex:1}
+#dashcam-section .dash-v78-content h3{font-size:1.2rem;color:#0d3767;margin:0}
+#dashcam-section .dash-v78-content p{margin:0;line-height:1.55;color:#42586d}
+#dashcam-section .dash-v78-tags{display:flex;gap:6px;flex-wrap:wrap}
+#dashcam-section .dash-v78-tags span{font-size:.76rem;background:#eaf2ff;color:#1653a0;padding:5px 9px;border-radius:999px;font-weight:650}
+#dashcam-section .dash-v78-content details{margin-top:auto;border-top:1px solid #dce6ef;padding-top:12px}
+#dashcam-section .dash-v78-content summary{color:#1261ac;font-weight:700;cursor:pointer}
+#dashcam-section .dash-v78-content ul{padding-left:19px;margin:12px 0;line-height:1.55;color:#354a60}
+#dashcam-section .dash-v78-content li{margin-bottom:6px}
+#dashcam-section .dash-v78-note{font-size:.88rem;color:#607080}
+#dashcam-section .dash-v78-secondary{width:100%;max-height:170px;object-fit:contain;background:#f4f8fc;border-radius:10px;margin-top:10px}
+@media(max-width:1000px){#dashcam-section .dash-v78-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){#dashcam-section .dash-v78-grid{grid-template-columns:1fr}}
+
+
+.dash-v79-note{margin:12px 0 24px;padding:15px 18px;border-left:4px solid #1871d3;background:#eef5fd;color:#173e67;border-radius:6px;line-height:1.6}.dash-v78-intro{line-height:1.6}
+
+.dash-v80-hero{display:grid;grid-template-columns:minmax(230px,.85fr) minmax(0,1.15fr);gap:28px;align-items:center;background:linear-gradient(135deg,#e8f2fc,#f7faff);border:1px solid #d4e3f3;border-radius:20px;padding:24px;margin-bottom:30px;box-shadow:0 8px 25px rgba(17,58,104,.08)}.dash-v80-hero-image{width:100%;height:auto;display:block;object-fit:contain;border-radius:12px;background:#fff}.dash-v80-hero h2{color:#123f70;margin:0 0 16px;font-size:clamp(1.6rem,3vw,2.4rem)}.dash-v80-hero .dash-v78-intro{font-size:1.08rem;margin:0 0 18px}.dash-v80-hero .dash-v79-note{margin:0;font-size:.98rem}@media(max-width:760px){.dash-v80-hero{grid-template-columns:1fr;padding:16px;gap:16px}.dash-v80-hero-image{max-height:360px;object-fit:contain}.dash-v80-hero h2{font-size:1.65rem}}
+
+
+/* Safe additive styling; original styles and media remain unchanged. */
+.esi-whatsapp-usa a{display:inline-flex;align-items:center;gap:.4rem;padding:.65rem .9rem;border-radius:10px;background:#167a48;color:#fff!important;font-weight:700;text-decoration:none}
+.esi-whatsapp-usa a:hover,.esi-whatsapp-usa a:focus-visible{background:#105c36}
+
+
+
+/* ESI 2026-10-16: unified visual rhythm; mobile DVR/MDVR presentation is not changed. */
+:root{--esi-section-space:48px;--esi-block-space:24px;--esi-card-gap:20px}
+main>section:not(.esi-spec-group),body>section:not(.esi-spec-group){padding-top:var(--esi-section-space);padding-bottom:var(--esi-section-space)}
+main>section+section,body>section+section{margin-top:0}
+section:not(.esi-spec-group) h2{margin-top:0;margin-bottom:12px}
+section:not(.esi-spec-group)>.wrap>.intro{margin-top:0;margin-bottom:var(--esi-block-space)}
+.esi-specialties-grid,.technical-grid,.esi-portfolio-grid,.servicegrid{gap:var(--esi-card-gap)}
+.esi-specialties-grid{margin-top:var(--esi-block-space);margin-bottom:var(--esi-block-space)}
+#plataformas .esi-video-grid{gap:var(--esi-card-gap);margin-top:var(--esi-block-space);margin-bottom:var(--esi-block-space)}
+#plataformas .platform-gallery{gap:16px;margin-top:var(--esi-block-space);margin-bottom:var(--esi-block-space)}
+#galeria-tecnica .technical-grid{margin-top:var(--esi-block-space);margin-bottom:var(--esi-block-space)}
+#productos .products-heading{margin-top:0;margin-bottom:var(--esi-block-space)}
+/* Remove accidental empty paragraph spacers without hiding actual text. */
+section p:empty{display:none}
+@media(max-width:700px){:root{--esi-section-space:32px;--esi-block-space:18px;--esi-card-gap:16px}#plataformas .esi-video-grid{gap:16px}.esi-specialties-grid{margin-top:18px;margin-bottom:18px}}
+
+
+
+/* Espaciado por bloques reales, no solo por section directo */
+#plataformas .esi-video-grid{margin-block:16px!important;gap:16px!important}
+#plataformas .platform-gallery{margin-block:16px!important;gap:16px!important}
+#plataformas .card-body{padding-bottom:20px!important}
+#galeria-tecnica{margin-top:0!important;padding-top:32px!important}
+#galeria-tecnica .technical-grid{margin-top:16px!important}
+#productos .grid,#productos .cards,#productos .product-grid{row-gap:20px!important}
+.technical-grid,.esi-specialties-grid{row-gap:20px!important}
+.region .esi-wa-icon{width:24px;height:24px;object-fit:contain;vertical-align:middle;margin-right:7px}
+.esi-whatsapp-usa a{display:inline-flex;align-items:center;justify-content:center;gap:4px}
+@media(max-width:700px){#galeria-tecnica{padding-top:24px!important}#plataformas .esi-video-grid{margin-block:12px!important}}
+
+
+
+/* ESI REVIEW 2026-10-16 — compact rhythm for entire site; MDVR product cards untouched. */
+:root{--esi-section-space:30px;--esi-block-space:18px;--esi-card-gap:18px}
+main > section:not(.esi-spec-group),body > section:not(.esi-spec-group){padding-block:30px!important;margin-block:0!important}
+main > section:not(.esi-spec-group) + section:not(.esi-spec-group){margin-top:0!important}
+#productos,#galeria-tecnica,#accesorios-mdvr,#rastreo,#dashcam-section,#servicios,#nosotros,#contacto{padding-block:30px!important}
+#productos .wrap > :is(h2,h3,p),#galeria-tecnica .wrap > :is(h2,h3,p),#rastreo .wrap > :is(h2,h3,p),#servicios .wrap > :is(h2,h3,p){margin-block:10px 16px}
+#productos .grid,#productos .cards,#productos .product-grid,#galeria-tecnica .technical-grid,#dashcam-section .dash-v78-grid,.esi-specialties-grid,.esi-portfolio-grid{row-gap:18px!important}
+#plataformas .esi-video-grid,#plataformas .platform-gallery{margin-block:14px!important}
+#galeria-tecnica .technical-grid{margin-block:16px!important}
+#dashcam-section .dash-v78-intro{margin:8px 0 18px!important}
+#dashcam-section .dash-v78-grid{margin-block:18px!important}
+#servicios .esi-portfolio-grid,.esi-specialties-grid{margin-block:18px!important}
+#nosotros .purpose,#trayectoria.history{margin-top:20px!important}
+.region .esi-wa-icon{width:26px;height:26px;object-fit:contain}
+@media(max-width:700px){:root{--esi-section-space:22px;--esi-block-space:14px;--esi-card-gap:14px}main > section:not(.esi-spec-group),body > section:not(.esi-spec-group),#productos,#galeria-tecnica,#accesorios-mdvr,#rastreo,#dashcam-section,#servicios,#nosotros,#contacto{padding-block:22px!important}}
+
+
+
+/* ESI revisión: mismo intervalo entre secciones que las tarjetas DVR/MDVR e IVMS. */
+main > section{padding-top:16px!important;padding-bottom:16px!important;margin-top:0!important;margin-bottom:0!important}
+main > section > .wrap{margin-top:0!important;margin-bottom:0!important}
+main > section + section{margin-top:0!important}
+#productos .products-heading{margin-bottom:16px!important}
+#galeria-tecnica{padding-top:16px!important}
+#galeria-tecnica .technical-grid{margin-top:16px!important;margin-bottom:16px!important}
+#accesorios-mdvr{padding-top:16px!important;padding-bottom:16px!important}
+#rastreo,#dashcam-section,#servicios,#nosotros,#contacto{padding-top:16px!important;padding-bottom:16px!important}
+#trayectoria.history{margin-top:16px!important}
+.esi-specialties-grid{margin-top:16px!important;margin-bottom:16px!important}
+.esi-specialty-card img{object-fit:contain;background:#f5f8fc}
+@media(max-width:700px){main > section,#accesorios-mdvr,#rastreo,#dashcam-section,#servicios,#nosotros,#contacto{padding-top:14px!important;padding-bottom:14px!important}#trayectoria.history{margin-top:14px!important}}
+
+
+
+/* Final review: wider metal-detector illustration within its existing card. */
+.esi-specialty-card:has(.esi-metal-wide-photo) img.esi-metal-wide-photo{width:100%;height:270px;object-fit:cover;object-position:center 43%;background:#f5f8fc}
+@media(max-width:600px){.esi-specialty-card:has(.esi-metal-wide-photo) img.esi-metal-wide-photo{height:290px;object-fit:contain}}
+
+
+
+/* Íconos de WhatsApp en contactos internacionales. Sin enlaces en Colombia y España. */
+#contacto .esi-whatsapp-usa a{background:transparent!important;color:#173657!important;padding:8px 0!important;border-radius:0!important;display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;text-decoration:none!important}
+#contacto .esi-whatsapp-usa a:hover{text-decoration:underline!important}
+#contacto .esi-wa-pending{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px!important;color:#173657!important;font-weight:650;font-size:14px!important}
+#contacto .esi-wa-new{width:46px!important;height:46px!important;object-fit:contain!important;display:inline-block;vertical-align:middle;flex-shrink:0;margin:0!important;border-radius:11px}
+
+
+
+#software-digital{background:#edf3f9!important;scroll-margin-top:92px}
+#software-digital .esi-software-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:27px}
+#software-digital .esi-software-card{background:linear-gradient(145deg,#f6fbff,#dceafa);border:1px solid #c5dbee;border-top:4px solid #0759bc;border-radius:17px;padding:23px;box-shadow:0 8px 23px rgba(10,55,106,.1);min-width:0}
+#software-digital .esi-software-icon{font-size:34px;margin-bottom:12px}
+#software-digital .esi-software-card h3{font-size:18px;color:#124779;margin:0 0 9px}
+#software-digital .esi-software-card p{font-size:15px;line-height:1.65;color:#405872;margin:0}
+#software-digital .esi-software-cta{margin-top:23px;background:linear-gradient(135deg,#dceafa,#bad8f3);border:1px solid #b9d3eb;border-radius:15px;padding:22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+#software-digital .esi-software-cta p{margin:0;max-width:710px;color:#173657}
+#software-digital .esi-software-cta .btn{flex-shrink:0}
+@media(max-width:950px){#software-digital .esi-software-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){#software-digital .esi-software-grid{grid-template-columns:1fr;gap:14px}#software-digital .esi-software-card{padding:19px}#software-digital .esi-software-cta{display:block}#software-digital .esi-software-cta .btn{margin-top:15px}}
+
+
+
+/* Uniform royal blue quote buttons and gently deeper blue-gray surfaces */
+:root{--esi-background:#dce7f2;--esi-surface:#e3edf7}
+html,body,section:not(.hero):not(.contact),section.service,section.gps-section,#nosotros,#productos,#servicios,#rastreo,#galeria-tecnica,#dashcam-section{background:#dce7f2!important;background-image:none!important}
+.card,.tile,.esi-specialty-card,.esi-portfolio-card,.purpose-item,.history-item,.esi-catalog-card,.esi-model,.esi-fleet-features article{background:linear-gradient(145deg,#eaf2fa,#dce9f6)!important}
+.photo-product,.visual,.technical-grid figure,.platform-gallery figure,.esi-catalog-visual,.esi-catalog-v54 .esi-catalog-visual,.esi-fleet-v56 figure,.esi-fleet-v56 figure img{background-color:#dce8f4!important}
+button.btn.outline, a.btn.outline, button.btn, a.btn, .platform-cta, #contacto button[type=submit]{background:#0759bc!important;color:#fff!important;border:1.5px solid #0759bc!important;box-shadow:0 3px 9px rgba(5,48,111,.16)}
+button.btn:hover,a.btn:hover,.platform-cta:hover,#contacto button[type=submit]:hover{background:#064797!important;color:#fff!important}
+#feedback{font-weight:600;line-height:1.5}
+
+
+
+/* Fondo continuo alrededor de fotos y videos, sin modificar los pixeles de los archivos. */
+:root{--esi-photo-bg:#DCE7F2;--esi-card-bg:#EAF2FA;--esi-photo-border:#C4D5E5}
+html,body,section:not(.hero):not(.contact),section.service,section.gps-section,
+#productos,#galeria-tecnica,#rastreo,#dashcam-section,#servicios,#nosotros{
+ background-color:var(--esi-photo-bg)!important;
+}
+/* Marcos y superficies de medios: todas las fotos comparten el mismo tono. */
+.visual,.visual.dash,.photo-product,#productos .photo-product,
+#productos .products-heading-photo,#productos .products-heading-photo img,
+#dashcam-section .dashcam-card .esi-v41-photo,
+#productos .alarm-app-card .esi-v41-photo,
+#productos .alarm-app-card>.visual,
+#plataformas .platform-main,
+#plataformas .platform-gallery figure,
+#plataformas .platform-gallery figure:last-child,
+#plataformas .platform-gallery figure img,
+#plataformas .platform-gallery figure:last-child img,
+#plataformas .esi-video-item,
+#galeria-tecnica .esi-catalog-visual,
+.esi-catalog-visual,.esi-catalog-photo,
+.technical-grid figure,.platform-gallery figure,
+#rastreo.esi-fleet-v56 figure,
+#rastreo.esi-fleet-v56 .esi-fleet-hero-figure img,
+#rastreo.esi-fleet-v56 .esi-fleet-gallery img,
+.esi-fleet-v56 figure img,
+.esi-specialty-card img,
+#productos .photo-product img,
+#productos .new-image-gallery figure,
+#productos .new-image-gallery img,
+#productos .alarm-gallery figure{
+ background:var(--esi-photo-bg)!important;
+ background-image:none!important;
+}
+/* Recuadros informativos distinguibles, con fondo suavemente mas claro. */
+.card,.tile,.esi-specialty-card,.esi-specialty-content,
+.esi-portfolio-card,.purpose-item,.history-item,
+#galeria-tecnica .esi-catalog-card,
+#rastreo.esi-fleet-v56 .esi-fleet-features article,
+#rastreo.esi-fleet-v56 .esi-fleet-functions li{
+ background:var(--esi-card-bg)!important;
+ background-image:none!important;
+ border-color:var(--esi-photo-border)!important;
+}
+/* Mantener el azul rey de portada, contacto y botones; no aplicar filtros a las fotos. */
+
+
+
+/* Consistencia de superficies: conserva la legibilidad y las fotos originales. */
+#galeria-tecnica .esi-catalog-card, #galeria-tecnica .esi-catalog-v54 .esi-catalog-card {background:#e7f0f9!important;}
+#galeria-tecnica .esi-catalog-visual, #galeria-tecnica .esi-catalog-v54 .esi-catalog-visual {background:#dce8f5!important;}
+#galeria-tecnica .esi-catalog-photo {background:transparent!important;}
+#productos .card, #dashcam-section .card {background:#e7f0f9!important;}
+#productos .photo-product, #dashcam-section .photo-product {background:#e7f0f9!important;}
+
+
+
+/* Catálogo: imagen JH4AN-HD en la raíz; tarjetas Dashcam con fondo azul grisáceo. */
+#dashcam-section .dash-v78-card{background:#e7f0f9!important;border-color:#c7dceb!important}
+#dashcam-section .dash-v78-content{background:#e7f0f9!important}
+#dashcam-section .dash-v78-photo{background:#dce8f5!important;background-image:none!important}
+#dashcam-section .dash-v78-secondary{background:#dce8f5!important}
+
+
+header .brand-logo{width:260px;height:auto;border-radius:0}header .brand{flex-shrink:0}.footer-brand{display:block;margin-bottom:18px}.footer-brand img{width:min(360px,100%);height:auto;border-radius:10px}#software-digital .digital-hero{display:block;width:100%;height:auto;margin:28px 0;border-radius:18px}#software-digital .esi-software-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#software-digital .esi-software-card{padding:0;overflow:hidden;display:flex;flex-direction:column}#software-digital .esi-software-card img{display:block;width:100%;height:auto;border-radius:0}#software-digital .digital-copy{padding:24px;display:flex;flex-direction:column;align-items:flex-start;gap:14px;flex:1}#software-digital .digital-copy .btn{margin-top:auto}.digital-original{margin-top:30px}.digital-original summary{cursor:pointer;font-weight:700;padding:16px}.digital-original article{padding:20px!important}@media(max-width:1100px){header .bar{flex-wrap:wrap}header .brand-logo{width:220px}}@media(max-width:650px){#software-digital .esi-software-grid{grid-template-columns:1fr}header .brand-logo{width:190px}}
+
+.hero#inicio{display:block!important;padding:48px 0!important;min-height:0!important}.hero#inicio::before,.hero#inicio::after{display:none!important}.hero#inicio .priority-hero{display:grid!important;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px;align-items:center;padding-bottom:0!important}.hero#inicio .wrap>*{max-width:none!important}.hero#inicio h1{font-size:clamp(30px,3.3vw,46px);max-width:100%}.hero#inicio p{max-width:100%;line-height:1.65}.hero#inicio .btn{margin:6px 8px 6px 0}.priority-image img{display:block;width:100%;height:auto;border-radius:16px}.priority-vehicle-cover{display:block;width:100%;max-height:360px;object-fit:contain;margin:0 0 30px;border-radius:16px}.bar{gap:12px}nav{gap:14px}nav a{font-size:13px}header .brand-logo{width:230px}@media(max-width:900px){.hero#inicio .priority-hero{grid-template-columns:1fr!important}.priority-image{max-width:720px}.hero#inicio{padding:30px 0!important}}@media(min-width:851px) and (max-width:1150px){.bar>nav{width:100%;justify-content:center;padding:8px 0}.bar{padding-top:10px;padding-bottom:10px}}
+
+
+.esi-light-footer {color:#092052;background:#f3f7ff;border-top:1px solid #d4e0f4;border-bottom:5px solid #0059ce}
+.esi-footer-links {display:grid;grid-template-columns:minmax(190px,1.7fr) repeat(3,minmax(0,1fr)) minmax(70px,.65fr);align-items:stretch}
+.esi-footer-links a {color:inherit;display:grid;align-content:center;justify-items:center;gap:.35rem;text-align:center;padding:.7rem 1rem;font-weight:700;line-height:1.25}
+.esi-footer-links a + a {border-inline-start:1px solid #adbfdf}
+.esi-footer-links a:hover {color:#0059ce;text-decoration:underline}
+.esi-footer-links img {display:block;width:min(100%,300px);height:auto}
+header .brand-logo, .esi-footer-logo img {mix-blend-mode:multiply}
+.esi-footer-links a {text-decoration:none}
+.esi-footer-links a:focus-visible {outline:2px solid #0059ce;outline-offset:-2px}
+.esi-footer-links img.esi-footer-icon {width:36px;height:36px;object-fit:contain}
+.esi-footer-copyright {text-align:center;margin:1rem 0 0}
+#nosotros > .wrap > p {max-width:78ch}
+#nosotros > .wrap > ul {padding-inline-start:1.4rem;max-width:78ch}
+#nosotros > .wrap > ul li {margin-block:.55rem}
+@media(max-width:760px) {
+  .esi-footer-links {grid-template-columns:repeat(2,minmax(0,1fr));row-gap:.55rem}
+  .esi-footer-links .esi-footer-logo {grid-column:1/-1}
+  .esi-footer-links a + a {border-inline-start:0}
+  .esi-footer-links a:nth-child(odd):not(:first-child) {border-inline-start:1px solid #adbfdf}
+}
+
+
+.esi-contact-email a{color:inherit;overflow-wrap:anywhere}
+
+
+#contacto .esi-contact-email {display:grid;gap:12px;margin:24px 0;color:#fff;}
+#contacto .esi-contact-email-row {display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 20px;align-items:baseline;}
+#contacto .esi-contact-email-row span {font-weight:600;}
+#contacto .esi-contact-email-row a {color:inherit;overflow-wrap:anywhere;line-height:1.5;}
+@media(max-width:600px) {
+#contacto .esi-contact-email-row {grid-template-columns:minmax(0,1fr);gap:2px;}
+#contacto .esi-contact-email {gap:16px;}
+}
+
+
+
+:root{--esi-photo-bg:#dce7f2;--esi-panel-bg:#e6eff8}
+/* Botones de cotización: azul rey consistente, incluso los que antes eran outline. */
+button.btn.outline, a.btn.outline, .actions .btn.outline,
+button[onclick*="quote("], #alarma-quote, #esi-software-quote,
+a[href="#contacto"].btn, .platform-cta {
+ background:#0759bc!important;color:#fff!important;border:2px solid #0759bc!important;
+ box-shadow:0 3px 9px rgba(0,52,120,.12);text-decoration:none;
+}
+button.btn.outline:hover,a.btn.outline:hover,button[onclick*="quote("]:hover,
+#alarma-quote:hover,#esi-software-quote:hover,a[href="#contacto"].btn:hover{
+ background:#064795!important;border-color:#064795!important;color:#fff!important;
+}
+button.btn.outline span,button[onclick*="quote("] span{color:#fff!important}
+/* Marcos de fotos y espacios circundantes, sin filtros sobre los productos. */
+.photo-product,.visual.photo-product,.esi-v41-photo,.esi-catalog-visual,
+.esi-catalog-photo,.esi-fleet-v56 figure,.esi-fleet-v56 figure img,
+.technical-grid figure,.technical-grid img,.platform-main,
+.platform-gallery figure,.platform-gallery figure img,
+.esi-specialty-card img,.esi-catalog-v54 .esi-catalog-visual,
+#productos .products-heading-photo,#productos .products-heading-photo img,
+#productos .photo-product img,#productos .new-image-gallery figure,
+#productos .new-image-gallery img,#galeria-tecnica .esi-catalog-visual,
+#rastreo .esi-fleet-gallery img,#rastreo .esi-fleet-hero-figure img,
+#plataformas .platform-gallery figure img,
+#plataformas .platform-gallery figure:last-child img{
+ background-color:var(--esi-photo-bg)!important;
+}
+.card,.tile,.esi-specialty-card,.esi-catalog-card,.esi-model,.esi-fleet-features article{
+ background-color:var(--esi-panel-bg)!important;
+}
+#quoteform{scroll-margin-top:110px}
+
+
+
+#mdvr.details,#dashcam.details,#alarma-detalles.details{background:#e6eff8!important;color:#142b46}
+#feedback{color:#123e72!important;font-weight:600;line-height:1.6}
+#quoteform .esi-mail-help{color:#123e72;font-size:13px;line-height:1.6;margin-top:16px}
+#quoteform .esi-mail-help a{color:#064795;text-decoration:underline;overflow-wrap:anywhere}
+
+
+/* Former style attributes */
+:is(#esi-csp-specificity#esi-csp-specificity#esi-csp-specificity,.esi-csp-inline-1){background:#fff2ce;padding:14px;text-align:center}
+:is(#esi-csp-specificity#esi-csp-specificity#esi-csp-specificity,.esi-csp-inline-2){font-weight:700;white-space:nowrap}
+:is(#esi-csp-specificity#esi-csp-specificity#esi-csp-specificity,.esi-csp-inline-3){margin-block-start:24px}
+:is(#esi-csp-specificity#esi-csp-specificity#esi-csp-specificity,.esi-csp-inline-4){display:none}

@@ -1,0 +1,1 @@
+(function(){function syncPortfolio(){var en=document.documentElement.lang==='en';document.querySelectorAll('#servicios [data-es][data-en]').forEach(function(el){el.textContent=en?el.dataset.en:el.dataset.es;});}syncPortfolio();new MutationObserver(syncPortfolio).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});})();
